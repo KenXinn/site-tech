@@ -56,6 +56,10 @@ header{border-bottom:1px solid var(--border);background:rgba(15,23,42,.92);posit
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .tag{font-size:.78rem;background:#0b1220;border:1px solid var(--border);color:var(--muted);padding:3px 9px;border-radius:999px}
 footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 18px;text-align:center;color:var(--muted);font-size:.82rem}
+.ad-side{position:fixed;top:84px;width:160px;height:600px;z-index:20;display:none}
+#ad-left{left:12px}#ad-right{right:12px}
+@media(min-width:1240px){.ad-side{display:block}}
+#ad-cta-banner{margin:16px 0;text-align:center}
 </style>
 </head>
 <body>
@@ -72,6 +76,7 @@ footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 18px;text
     <div style="color:var(--muted);font-size:.85rem">Published Nov 30, 2026 &middot; Was $46.16, now $4.38</div>
     <img class="article-img" src="../images/bluetooth_karaoke_microphone_with_led_lights.jpg" alt="Looking for a Bluetooth Karaoke Microphone? Check Out This LED Model">
     <div class="cta-row"><a class="btn btn-primary" href="https://s.click.aliexpress.com/e/_c3kKN3q5" target="_blank" rel="nofollow noopener sponsored">Check Latest Price &amp; Specs &rarr;</a><a class="btn btn-yt" href="https://youtu.be/l-8mIonWMxA" target="_blank" rel="noopener">&#9654; Watch Video on YouTube</a></div>
+    <div id="ad-cta-banner"></div>
     
     <div class="box">
       <h2>Quick Overview</h2>
@@ -90,6 +95,9 @@ footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 18px;text
     <p style="color:var(--muted);font-size:.78rem;margin-top:18px"><em>Disclosure: Some links on this page are affiliate links. We may earn a small commission at no extra cost to you.</em></p>
     <h2 style="margin-top:32px">More in Sengkuni Tech Notes</h2><div class="grid"><a class="card" href="fnirsi_nvs_20_4k_night_vision_monocular.html"><img src="../images/fnirsi_nvs_20_4k_night_vision_monocular.jpg" alt="FNIRSI NVS-20 4K Night Vision Monocular — Design and Features Explained" loading="lazy"><div class="card-body"><div class="card-title">FNIRSI NVS-20 4K Night Vision Monocular — Design and Features Explained</div></div></a><a class="card" href="eyoyo_bluetooth_2d_barcode_scanner.html"><img src="../images/eyoyo_bluetooth_2d_barcode_scanner.jpg" alt="Eyoyo Bluetooth 2D Barcode Scanner Buyer’s Guide Before You Buy" loading="lazy"><div class="card-body"><div class="card-title">Eyoyo Bluetooth 2D Barcode Scanner Buyer’s Guide Before You Buy</div></div></a><a class="card" href="bluetooth_calling_smart_watch.html"><img src="../images/bluetooth_calling_smart_watch.jpg" alt="Bluetooth Calling Smartwatch — Design, Build and Key Features Explained" loading="lazy"><div class="card-body"><div class="card-title">Bluetooth Calling Smartwatch — Design, Build and Key Features Explained</div></div></a></div>
   </main>
+  <div id="ad-left" class="ad-side"></div>
+  <div id="ad-right" class="ad-side"></div>
   <footer>&copy; 2026 Sengkuni Tech Notes &middot; <a href="../about.html">About</a> &middot; <a href="../privacy.html">Privacy Policy</a> &middot; <a href="../feed.xml">RSS Feed</a></footer>
+  <script src="../ads.js" defer></script>
 </body>
 </html>

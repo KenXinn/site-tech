@@ -56,6 +56,10 @@ header{border-bottom:1px solid var(--border);background:rgba(15,23,42,.92);posit
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .tag{font-size:.78rem;background:#0b1220;border:1px solid var(--border);color:var(--muted);padding:3px 9px;border-radius:999px}
 footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 18px;text-align:center;color:var(--muted);font-size:.82rem}
+.ad-side{position:fixed;top:84px;width:160px;height:600px;z-index:20;display:none}
+#ad-left{left:12px}#ad-right{right:12px}
+@media(min-width:1240px){.ad-side{display:block}}
+#ad-cta-banner{margin:16px 0;text-align:center}
 </style>
 </head>
 <body>
@@ -72,6 +76,7 @@ footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 18px;text
     <div style="color:var(--muted);font-size:.85rem">Published Nov 30, 2026 &middot; Was $41.72, now $9.86</div>
     <img class="article-img" src="../images/automatic_sensor_lid_bin.jpg" alt="Automatic Sensor Lid Bin — Design, Features and Buying Advice">
     <div class="cta-row"><a class="btn btn-primary" href="https://s.click.aliexpress.com/e/_c2Q9xUmN" target="_blank" rel="nofollow noopener sponsored">Check Latest Price &amp; Specs &rarr;</a><a class="btn btn-yt" href="https://youtu.be/iX6MVLEuM0w" target="_blank" rel="noopener">&#9654; Watch Video on YouTube</a></div>
+    <div id="ad-cta-banner"></div>
     
     <div class="box">
       <h2>Quick Overview</h2>
@@ -90,6 +95,9 @@ footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 18px;text
     <p style="color:var(--muted);font-size:.78rem;margin-top:18px"><em>Disclosure: Some links on this page are affiliate links. We may earn a small commission at no extra cost to you.</em></p>
     <h2 style="margin-top:32px">More in Sengkuni Tech Notes</h2><div class="grid"><a class="card" href="bluetooth_calling_smart_watch.html"><img src="../images/bluetooth_calling_smart_watch.jpg" alt="Bluetooth Calling Smartwatch — Design, Build and Key Features Explained" loading="lazy"><div class="card-body"><div class="card-title">Bluetooth Calling Smartwatch — Design, Build and Key Features Explained</div></div></a><a class="card" href="baseus_15_in_1_160w_usb_c_dock.html"><img src="../images/baseus_15_in_1_160w_usb_c_dock.jpg" alt="Baseus 15-in-1 USB-C Dock Buyer’s Guide: Specs Before You Buy" loading="lazy"><div class="card-body"><div class="card-title">Baseus 15-in-1 USB-C Dock Buyer’s Guide: Specs Before You Buy</div></div></a><a class="card" href="7_inch_usb_sim_racing_dashboard.html"><img src="../images/7_inch_usb_sim_racing_dashboard.jpg" alt="7-Inch USB Sim Racing Dashboard: Strong Value for Your Rig" loading="lazy"><div class="card-body"><div class="card-title">7-Inch USB Sim Racing Dashboard: Strong Value for Your Rig</div></div></a></div>
   </main>
+  <div id="ad-left" class="ad-side"></div>
+  <div id="ad-right" class="ad-side"></div>
   <footer>&copy; 2026 Sengkuni Tech Notes &middot; <a href="../about.html">About</a> &middot; <a href="../privacy.html">Privacy Policy</a> &middot; <a href="../feed.xml">RSS Feed</a></footer>
+  <script src="../ads.js" defer></script>
 </body>
 </html>

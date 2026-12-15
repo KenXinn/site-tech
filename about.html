@@ -44,6 +44,10 @@ header{border-bottom:1px solid var(--border);background:rgba(15,23,42,.92);posit
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .tag{font-size:.78rem;background:#0b1220;border:1px solid var(--border);color:var(--muted);padding:3px 9px;border-radius:999px}
 footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 18px;text-align:center;color:var(--muted);font-size:.82rem}
+.ad-side{position:fixed;top:84px;width:160px;height:600px;z-index:20;display:none}
+#ad-left{left:12px}#ad-right{right:12px}
+@media(min-width:1240px){.ad-side{display:block}}
+#ad-cta-banner{margin:16px 0;text-align:center}
 </style>
 </head>
 <body>
@@ -57,6 +61,9 @@ footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 18px;text
     <h1 style="margin:10px 0 12px">About Sengkuni Tech Notes</h1>
     <div class="box"><p>Concise reviews, buyer checklists, and video guides on 3D printing, smart gadgets, and everyday tech.</p><p>We publish concise product overviews, practical buyer checklists, and linked YouTube video guides to help shoppers compare options before ordering online.</p><p><strong>Affiliate Disclosure:</strong> Some outbound links on this site are affiliate links. If you purchase through them, we may earn a small commission at no additional cost to you.</p></div>
   </main>
+  <div id="ad-left" class="ad-side"></div>
+  <div id="ad-right" class="ad-side"></div>
   <footer>&copy; 2026 Sengkuni Tech Notes &middot; <a href="about.html">About</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="feed.xml">RSS Feed</a></footer>
+  <script src="ads.js" defer></script>
 </body>
 </html>

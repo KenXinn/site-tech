@@ -56,6 +56,10 @@ header{border-bottom:1px solid var(--border);background:rgba(15,23,42,.92);posit
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .tag{font-size:.78rem;background:#0b1220;border:1px solid var(--border);color:var(--muted);padding:3px 9px;border-radius:999px}
 footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 18px;text-align:center;color:var(--muted);font-size:.82rem}
+.ad-side{position:fixed;top:84px;width:160px;height:600px;z-index:20;display:none}
+#ad-left{left:12px}#ad-right{right:12px}
+@media(min-width:1240px){.ad-side{display:block}}
+#ad-cta-banner{margin:16px 0;text-align:center}
 </style>
 </head>
 <body>
@@ -72,6 +76,7 @@ footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 18px;text
     <div style="color:var(--muted);font-size:.85rem">Published Nov 20, 2026 &middot; Was $286.00, now $103.74</div>
     <img class="article-img" src="../images/creality_space_pi_x4_filament_dryer.jpg" alt="Looking for a Filament Dryer? Check Out the Creality Space Pi X4">
     <div class="cta-row"><a class="btn btn-primary" href="https://s.click.aliexpress.com/e/_c3t6BR2v" target="_blank" rel="nofollow noopener sponsored">Check Latest Price &amp; Specs &rarr;</a><a class="btn btn-yt" href="https://youtu.be/pE-zf8j1SwU" target="_blank" rel="noopener">&#9654; Watch Video on YouTube</a></div>
+    <div id="ad-cta-banner"></div>
     
     <div class="box">
       <h2>Quick Overview</h2>
@@ -90,6 +95,9 @@ footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 18px;text
     <p style="color:var(--muted);font-size:.78rem;margin-top:18px"><em>Disclosure: Some links on this page are affiliate links. We may earn a small commission at no extra cost to you.</em></p>
     <h2 style="margin-top:32px">More in Sengkuni Tech Notes</h2><div class="grid"><a class="card" href="diy_corexy_pen_drawing_robot.html"><img src="../images/diy_corexy_pen_drawing_robot.jpg" alt="DIY CoreXY Pen Drawing Robot — Is It Actually Worth It?" loading="lazy"><div class="card-body"><div class="card-title">DIY CoreXY Pen Drawing Robot — Is It Actually Worth It?</div></div></a><a class="card" href="creality_sparkx_i7_3d_printer.html"><img src="../images/creality_sparkx_i7_3d_printer.jpg" alt="Creality SPARKX I7 3D Printer — Design, Build and Features Explained" loading="lazy"><div class="card-body"><div class="card-title">Creality SPARKX I7 3D Printer — Design, Build and Features Explained</div></div></a><a class="card" href="creality_cr_scan_raptor_3d_scanner.html"><img src="../images/creality_cr_scan_raptor_3d_scanner.jpg" alt="Creality CR-Scan Raptor 3D Scanner: Strong Value at This Price?" loading="lazy"><div class="card-body"><div class="card-title">Creality CR-Scan Raptor 3D Scanner: Strong Value at This Price?</div></div></a></div>
   </main>
+  <div id="ad-left" class="ad-side"></div>
+  <div id="ad-right" class="ad-side"></div>
   <footer>&copy; 2026 Sengkuni Tech Notes &middot; <a href="../about.html">About</a> &middot; <a href="../privacy.html">Privacy Policy</a> &middot; <a href="../feed.xml">RSS Feed</a></footer>
+  <script src="../ads.js" defer></script>
 </body>
 </html>
