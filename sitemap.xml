@@ -3,15 +3,15 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-17T14:21:02+00:00</lastmod>
+    <lastmod>2026-12-17T15:59:02+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-17T14:21:02+00:00</lastmod>
+    <lastmod>2026-12-17T15:59:02+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-17T14:21:02+00:00</lastmod>
+    <lastmod>2026-12-17T15:59:02+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/moondrop_space_travel_2_ultra_tws_bluetooth.html</loc>
@@ -115,6 +115,22 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/znp_z01_ai_translator_badge.html</loc>
+    <lastmod>2026-12-17T15:08:33+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/znp_z01_ai_translator_badge.jpg</image:loc>
+      <image:title>Looking for an AI Translator Badge? Check the ZNP Z01</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/insta360_x4_8k_panoramic_action_camera.html</loc>
+    <lastmod>2026-12-17T14:58:12+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/insta360_x4_8k_panoramic_action_camera.jpg</image:loc>
+      <image:title>Looking for an 8K Panoramic Action Camera? Insta360 X4 Refurbished Review</image:title>
     </image:image>
   </url>
   <url>
