@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-17T14:16:08+00:00</lastmod>
+    <lastmod>2026-12-17T14:21:02+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-17T14:16:08+00:00</lastmod>
+    <lastmod>2026-12-17T14:21:02+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-17T14:16:08+00:00</lastmod>
+    <lastmod>2026-12-17T14:21:02+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/moondrop_space_travel_2_ultra_tws_bluetooth.html</loc>
+    <lastmod>2026-12-17T13:01:09+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/moondrop_space_travel_2_ultra_tws_bluetooth.jpg</image:loc>
+      <image:title>Looking for Budget Bluetooth Earphones? MOONDROP Space Travel 2 ULTRA</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/ladies_smartwatch_for_women_bluetooth_call_heart.html</loc>
+    <lastmod>2026-12-17T08:59:07+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/ladies_smartwatch_for_women_bluetooth_call_heart.jpg</image:loc>
+      <image:title>Stay Connected Easily with a Ladies Bluetooth Call Smartwatch</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/petg_3d_printer_filament_bundle.html</loc>
@@ -99,22 +115,6 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://tech.sengkunidev.web.id/p/moondrop_space_travel_2_ultra_tws_bluetooth.html</loc>
-    <lastmod>2026-12-17T13:01:09+00:00</lastmod>
-    <image:image>
-      <image:loc>https://tech.sengkunidev.web.id/images/moondrop_space_travel_2_ultra_tws_bluetooth.jpg</image:loc>
-      <image:title>Looking for Budget Bluetooth Earphones? MOONDROP Space Travel 2 ULTRA</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://tech.sengkunidev.web.id/p/ladies_smartwatch_for_women_bluetooth_call_heart.html</loc>
-    <lastmod>2026-12-17T08:59:07+00:00</lastmod>
-    <image:image>
-      <image:loc>https://tech.sengkunidev.web.id/images/ladies_smartwatch_for_women_bluetooth_call_heart.jpg</image:loc>
-      <image:title>Stay Connected Easily with a Ladies Bluetooth Call Smartwatch</image:title>
     </image:image>
   </url>
   <url>
