@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-17T15:59:02+00:00</lastmod>
+    <lastmod>2026-12-18T02:20:59+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-17T15:59:02+00:00</lastmod>
+    <lastmod>2026-12-18T02:20:59+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-17T15:59:02+00:00</lastmod>
+    <lastmod>2026-12-18T02:20:59+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/900000rpm_p70_cordless_air_blower_with_led.html</loc>
+    <lastmod>2026-12-18T00:49:16+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/900000rpm_p70_cordless_air_blower_with_led.jpg</image:loc>
+      <image:title>900000RPM P70 Cordless Air Blower — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/three_lens_1080p_driving_recorder.html</loc>
+    <lastmod>2026-12-17T23:05:54+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/three_lens_1080p_driving_recorder.jpg</image:loc>
+      <image:title>Three-Lens 1080P Driving Recorder — Is It Actually Worth It?</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/moondrop_space_travel_2_ultra_tws_bluetooth.html</loc>
@@ -115,6 +131,62 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/2026_guhuavmi_tank_ultra_1400mah_smart_watch_10atm.html</loc>
+    <lastmod>2026-12-17T22:46:25+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/2026_guhuavmi_tank_ultra_1400mah_smart_watch_10atm.jpg</image:loc>
+      <image:title>2026 GUHUAVMI TANK Ultra Smartwatch Buyer&#x27;s Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/4k_handheld_sports_camera_180_rotating_lens.html</loc>
+    <lastmod>2026-12-17T20:47:41+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/4k_handheld_sports_camera_180_rotating_lens.jpg</image:loc>
+      <image:title>4K Handheld Sports Camera with 180° Rotating Lens for $20.30</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/usb_c_ar_glasses_charging_adapter.html</loc>
+    <lastmod>2026-12-17T19:06:55+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/usb_c_ar_glasses_charging_adapter.jpg</image:loc>
+      <image:title>Looking for a USB-C AR Glasses Adapter? Check This Charging Hub</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/oneplus_magnetic_pocket_mini_camera_1080p.html</loc>
+    <lastmod>2026-12-17T19:02:05+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/oneplus_magnetic_pocket_mini_camera_1080p.jpg</image:loc>
+      <image:title>Looking for a Mini Action Camera? Check This Magnetic 1080p Waterproof Model</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/hot_rc_robot_smart_action_walk_singing_dance.html</loc>
+    <lastmod>2026-12-17T18:57:59+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/hot_rc_robot_smart_action_walk_singing_dance.jpg</image:loc>
+      <image:title>Looking for a Dancing Robot Toy? Check Out This Smart Action Robot</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/qidi_pla_rapido_metallic_filament.html</loc>
+    <lastmod>2026-12-17T17:03:37+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/qidi_pla_rapido_metallic_filament.jpg</image:loc>
+      <image:title>QIDI PLA Rapido Metallic Filament — Design, Features and Compatibility</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/forerunner_570_gps_smart_watch_3atm_waterproof.html</loc>
+    <lastmod>2026-12-17T16:56:00+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/forerunner_570_gps_smart_watch_3atm_waterproof.jpg</image:loc>
+      <image:title>Forerunner 570 GPS Smartwatch — Design, AMOLED Display and Key Features</image:title>
     </image:image>
   </url>
   <url>
