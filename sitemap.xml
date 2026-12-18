@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-18T02:20:59+00:00</lastmod>
+    <lastmod>2026-12-18T14:21:04+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-18T02:20:59+00:00</lastmod>
+    <lastmod>2026-12-18T14:21:04+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-18T02:20:59+00:00</lastmod>
+    <lastmod>2026-12-18T14:21:04+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/smart_ai_robot_remote_control_gesture_sensing.html</loc>
+    <lastmod>2026-12-18T13:05:02+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/smart_ai_robot_remote_control_gesture_sensing.jpg</image:loc>
+      <image:title>Smart AI Robot Review: Gesture Control at $51.79</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/x5_pro_portable_action_camera_4k_30fps_ultra.html</loc>
+    <lastmod>2026-12-18T11:08:44+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/x5_pro_portable_action_camera_4k_30fps_ultra.jpg</image:loc>
+      <image:title>X5 Pro 4K Action Camera Review: Strong Value at $43.59?</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/900000rpm_p70_cordless_air_blower_with_led.html</loc>
@@ -131,6 +147,62 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/geeetech_silk_pla_filament_5kg.html</loc>
+    <lastmod>2026-12-18T08:56:29+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/geeetech_silk_pla_filament_5kg.jpg</image:loc>
+      <image:title>GEEETECH Silk PLA Filament 5kg: Glossy Prints at a Great Price</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/hiwonder_puppypi_pro_kit_robot_dog_w_raspberry.html</loc>
+    <lastmod>2026-12-18T06:58:05+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/hiwonder_puppypi_pro_kit_robot_dog_w_raspberry.jpg</image:loc>
+      <image:title>Looking for a Raspberry Pi Robot Dog? Hiwonder PuppyPi Pro Compared</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/4g_lte_kids_smartwatch_1gb_8gb_memory_gps.html</loc>
+    <lastmod>2026-12-18T06:47:42+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/4g_lte_kids_smartwatch_1gb_8gb_memory_gps.jpg</image:loc>
+      <image:title>Looking for a Kids’ Smartwatch? Check This 4G LTE GPS Model</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/lenovo_portable_4k_vlog_camera_rotating_lens_flip.html</loc>
+    <lastmod>2026-12-18T04:59:55+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/lenovo_portable_4k_vlog_camera_rotating_lens_flip.jpg</image:loc>
+      <image:title>Lenovo Portable 4K Vlog Camera — Design, Lens &amp; Features Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/alien_18_3w_led_rgbw_dmx_dot_beam_wall.html</loc>
+    <lastmod>2026-12-18T04:50:16+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/alien_18_3w_led_rgbw_dmx_dot_beam_wall.jpg</image:loc>
+      <image:title>Create Better Lighting Scenes with ALIEN RGBW DMX Dot Beam Wall Light</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/sycreader_td_x1_usb_2d_barcode_scanner.html</loc>
+    <lastmod>2026-12-18T03:05:44+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/sycreader_td_x1_usb_2d_barcode_scanner.jpg</image:loc>
+      <image:title>SYCREADER TD-X1 USB 2D Barcode Scanner — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/2026_new_women_ai_smart_diagnosis_smart_watch.html</loc>
+    <lastmod>2026-12-18T02:46:32+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/2026_new_women_ai_smart_diagnosis_smart_watch.jpg</image:loc>
+      <image:title>Women’s AI Smart Diagnosis Smartwatch — What You Should Know</image:title>
     </image:image>
   </url>
   <url>
