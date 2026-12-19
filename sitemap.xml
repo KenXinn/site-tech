@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-18T14:21:04+00:00</lastmod>
+    <lastmod>2026-12-19T02:21:06+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-18T14:21:04+00:00</lastmod>
+    <lastmod>2026-12-19T02:21:06+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-18T14:21:04+00:00</lastmod>
+    <lastmod>2026-12-19T02:21:06+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/gvda_9999_count_true_rms_multimeter.html</loc>
+    <lastmod>2026-12-19T00:57:35+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/gvda_9999_count_true_rms_multimeter.jpg</image:loc>
+      <image:title>GVDA 9999-Count True RMS Multimeter — Design and Features Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/jayo_1_75mm_pla_pla_plus_3d_printer_filament_5.html</loc>
+    <lastmod>2026-12-18T20:58:56+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/jayo_1_75mm_pla_pla_plus_3d_printer_filament_5.jpg</image:loc>
+      <image:title>JAYO 1.75mm PLA/PLA Plus Filament: Value at $39.48</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/smart_ai_robot_remote_control_gesture_sensing.html</loc>
@@ -147,6 +163,22 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/7x40w_bee_eye_beam_wash_halo_effect_led.html</loc>
+    <lastmod>2026-12-18T18:49:03+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/7x40w_bee_eye_beam_wash_halo_effect_led.jpg</image:loc>
+      <image:title>7x40W Bee Eye Beam Wash LED: Strong Stage Lighting Value?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/ourlife_5k_action_camera_4k60fps_2_0_inch_touch.html</loc>
+    <lastmod>2026-12-18T15:02:41+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/ourlife_5k_action_camera_4k60fps_2_0_inch_touch.jpg</image:loc>
+      <image:title>Ourlife 5K Action Camera Review — Is It Actually Worth It?</image:title>
     </image:image>
   </url>
   <url>
