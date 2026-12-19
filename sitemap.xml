@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-19T02:21:06+00:00</lastmod>
+    <lastmod>2026-12-19T14:21:27+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-19T02:21:06+00:00</lastmod>
+    <lastmod>2026-12-19T14:21:27+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-19T02:21:06+00:00</lastmod>
+    <lastmod>2026-12-19T14:21:27+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/5w_led_white_red_blue_beam_pinspot_light.html</loc>
+    <lastmod>2026-12-19T12:48:25+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/5w_led_white_red_blue_beam_pinspot_light.jpg</image:loc>
+      <image:title>Create Focused Lighting with a 5W LED White Red Blue Pinspot</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/multimeter_6000_count_multimetro_test_aneng_620a.html</loc>
+    <lastmod>2026-12-19T11:02:14+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/multimeter_6000_count_multimetro_test_aneng_620a.jpg</image:loc>
+      <image:title>Looking for a Digital Multimeter? Check Out This ANENG AC/DC Meter</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/gvda_9999_count_true_rms_multimeter.html</loc>
@@ -163,6 +179,22 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/jayo_pla_plus_1_75mm_pla_3d_printer_filament.html</loc>
+    <lastmod>2026-12-19T06:59:10+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/jayo_pla_plus_1_75mm_pla_3d_printer_filament.jpg</image:loc>
+      <image:title>JAYO PLA Plus 1.75mm 3D Printer Filament — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/victor_8045mini_digital_multimeter_desktop_30000.html</loc>
+    <lastmod>2026-12-19T05:08:12+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/victor_8045mini_digital_multimeter_desktop_30000.jpg</image:loc>
+      <image:title>Victor 8045mini Digital Multimeter — Is It Actually Worth It?</image:title>
     </image:image>
   </url>
   <url>
@@ -3106,7 +3138,7 @@
     <lastmod>2026-11-20T17:21:45+00:00</lastmod>
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/geeetech_silk_pla_3d_printer_filament.jpg</image:loc>
-      <image:title>GEEETECH Silk PLA Filament Buyer&#x27;s Guide and Before You Buy Overview</image:title>
+      <image:title>GEEETECH Silk PLA Filament — Design, Features and Compatibility Explained</image:title>
     </image:image>
   </url>
   <url>
