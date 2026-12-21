@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-20T14:21:01+00:00</lastmod>
+    <lastmod>2026-12-21T02:20:57+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-20T14:21:01+00:00</lastmod>
+    <lastmod>2026-12-21T02:20:57+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-20T14:21:01+00:00</lastmod>
+    <lastmod>2026-12-21T02:20:57+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/portable_pocket_gimbal_camera_3_axis_anti_shake.html</loc>
+    <lastmod>2026-12-21T01:05:09+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/portable_pocket_gimbal_camera_3_axis_anti_shake.jpg</image:loc>
+      <image:title>Pocket 3-Axis Gimbal Camera: Smoother Footage for Less</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/24v_electric_dirt_bike_ride_on.html</loc>
+    <lastmod>2026-12-21T00:46:57+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/24v_electric_dirt_bike_ride_on.jpg</image:loc>
+      <image:title>24V Electric Dirt Bike Buyer’s Guide: Key Specs Before You Buy</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/bluetooth_ring_2d_barcode_scanner_shorts.html</loc>
@@ -211,6 +227,78 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/soundpeats_air5_pro_wireless_earbuds_55db_anc_shorts.html</loc>
+    <lastmod>2026-12-20T23:07:24+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/soundpeats_air5_pro_wireless_earbuds_55db_anc_shorts.jpg</image:loc>
+      <image:title>SoundPEATS Air5 Pro Review: 55dB ANC Earbuds at a Great Price #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/2026_new_flagship_zeblaze_stratos_4_pro_rugged.html</loc>
+    <lastmod>2026-12-20T22:46:33+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/2026_new_flagship_zeblaze_stratos_4_pro_rugged.jpg</image:loc>
+      <image:title>Zeblaze Stratos 4 Pro Rugged Smartwatch: Strong Value at $74.37</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/kingroon_pla_hs_3d_printer_filament_1_75mm_5kg.html</loc>
+    <lastmod>2026-12-20T21:00:29+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/kingroon_pla_hs_3d_printer_filament_1_75mm_5kg.jpg</image:loc>
+      <image:title>KINGROON PLA-HS 1.75mm 5kg Filament — Closer Look Breakdown</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/we2usat_k3_pro_6k_tv_box_shorts.html</loc>
+    <lastmod>2026-12-20T19:09:57+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/we2usat_k3_pro_6k_tv_box_shorts.jpg</image:loc>
+      <image:title>We2uSat K3 Pro 6K TV Box — Design and Features Explained #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/android_16_t95max_smart_home_theater_tv_box.html</loc>
+    <lastmod>2026-12-20T18:51:15+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/android_16_t95max_smart_home_theater_tv_box.jpg</image:loc>
+      <image:title>Simplify Home Viewing with Android 16 T95Max Smart Home Theater TV Box</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/mini_wireless_bluetooth_sport_earbuds.html</loc>
+    <lastmod>2026-12-20T17:02:52+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/mini_wireless_bluetooth_sport_earbuds.jpg</image:loc>
+      <image:title>Mini Wireless Bluetooth Sport Earbuds at a Low Price</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/insta360_x6_8k_1_inch_imaging_action_camera_dual.html</loc>
+    <lastmod>2026-12-20T16:59:35+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/insta360_x6_8k_1_inch_imaging_action_camera_dual.jpg</image:loc>
+      <image:title>Insta360 X6 8K 1-Inch Dual Action Camera: Is It Right for You?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/zoyi_zt_703s_50mhz_dual_channel_oscilloscope.html</loc>
+    <lastmod>2026-12-20T15:11:13+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/zoyi_zt_703s_50mhz_dual_channel_oscilloscope.jpg</image:loc>
+      <image:title>ZOYI ZT-703S Oscilloscope Multimeter — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/global_version_oneplus_watch_4_smart_watch_1_50.html</loc>
+    <lastmod>2026-12-20T14:57:33+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/global_version_oneplus_watch_4_smart_watch_1_50.jpg</image:loc>
+      <image:title>Looking for a Smartwatch? Check Out the OnePlus Watch 4 Global Version</image:title>
     </image:image>
   </url>
   <url>
