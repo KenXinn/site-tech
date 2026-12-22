@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-22T02:20:59+00:00</lastmod>
+    <lastmod>2026-12-22T14:21:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-22T02:20:59+00:00</lastmod>
+    <lastmod>2026-12-22T14:21:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-22T02:20:59+00:00</lastmod>
+    <lastmod>2026-12-22T14:21:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/motion_sensor_puck_lights_rechargeable_led.html</loc>
+    <lastmod>2026-12-22T13:04:22+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/motion_sensor_puck_lights_rechargeable_led.jpg</image:loc>
+      <image:title>Affordable Rechargeable Motion Sensor Puck Lights Review</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/m8_electric_motorcycle_speedometer_display.html</loc>
+    <lastmod>2026-12-22T11:03:00+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/m8_electric_motorcycle_speedometer_display.jpg</image:loc>
+      <image:title>Looking for a Citycoco Speedometer? Check This M8 Display</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/8mp_4k_poe_dome_security_camera.html</loc>
@@ -259,6 +275,94 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/garmin_forerunner_265_sports_smartwatch_with_gps.html</loc>
+    <lastmod>2026-12-22T10:58:16+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/garmin_forerunner_265_sports_smartwatch_with_gps.jpg</image:loc>
+      <image:title>Garmin Forerunner 265 Review: Strong GPS Smartwatch Value</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/drage_fabius_sen_sor_connection_cable_8608442_new_shorts.html</loc>
+    <lastmod>2026-12-22T10:56:10+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/drage_fabius_sen_sor_connection_cable_8608442_new_shorts.jpg</image:loc>
+      <image:title>Dräger Fabius Sensor Connection Cable 8608442 — What You Should Know #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/ansiki_portable_spot_welding_machine_2200mah_tft.html</loc>
+    <lastmod>2026-12-22T10:51:55+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/ansiki_portable_spot_welding_machine_2200mah_tft.jpg</image:loc>
+      <image:title>Portable Spot Welding Made Easier | Ansiki 2200mAh TFT Spot Welder</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/waterproof_dslr_camera_backpack_with_laptop_sleeve.html</loc>
+    <lastmod>2026-12-22T09:11:38+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/waterproof_dslr_camera_backpack_with_laptop_sleeve.jpg</image:loc>
+      <image:title>Waterproof DSLR Camera Backpack Buyer&#x27;s Guide and Overview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/cute_nunu_ai_plush_toy_w_smart_voice_led.html</loc>
+    <lastmod>2026-12-22T08:55:41+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/cute_nunu_ai_plush_toy_w_smart_voice_led.jpg</image:loc>
+      <image:title>Nunu-AI Interactive Plush Toy — Design, Voice and LED Eyes Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/4k_pocket_gimbal_camera_with_1_72_touch_screen.html</loc>
+    <lastmod>2026-12-22T08:48:17+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/4k_pocket_gimbal_camera_with_1_72_touch_screen.jpg</image:loc>
+      <image:title>4K Pocket Gimbal Camera — Design &amp; Key Features Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/ansvicam_4k_wifi_pocket_camera_330_auto_rotatable_shorts.html</loc>
+    <lastmod>2026-12-22T06:51:54+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/ansvicam_4k_wifi_pocket_camera_330_auto_rotatable_shorts.jpg</image:loc>
+      <image:title>ANSVICAM 4K WiFi Pocket Camera Review: Strong Value at $85 #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/10kg_asa_1_75mm_3d_printing_filament_for_fdm.html</loc>
+    <lastmod>2026-12-22T06:45:37+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/10kg_asa_1_75mm_3d_printing_filament_for_fdm.jpg</image:loc>
+      <image:title>10KG ASA 1.75mm 3D Printing Filament — What You Should Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/mma_arc_welding_machines_arc_current_adjustable_shorts.html</loc>
+    <lastmod>2026-12-22T05:04:03+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/mma_arc_welding_machines_arc_current_adjustable_shorts.jpg</image:loc>
+      <image:title>MMA ARC Welding Machine Review: Adjustable Current at $38.22 #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/470w_gan_multi_port_desktop_charger.html</loc>
+    <lastmod>2026-12-22T04:48:00+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/470w_gan_multi_port_desktop_charger.jpg</image:loc>
+      <image:title>470W GaN Desktop Charger — Design, Display and Key Features Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/cross_border_ai_smart_robot_with_voice_dialogue.html</loc>
+    <lastmod>2026-12-22T02:55:29+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/cross_border_ai_smart_robot_with_voice_dialogue.jpg</image:loc>
+      <image:title>Looking for an AI Robot? Compare This Voice Dialogue Smart Robot</image:title>
     </image:image>
   </url>
   <url>
