@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-22T14:21:00+00:00</lastmod>
+    <lastmod>2026-12-23T02:21:01+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-22T14:21:00+00:00</lastmod>
+    <lastmod>2026-12-23T02:21:01+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-22T14:21:00+00:00</lastmod>
+    <lastmod>2026-12-23T02:21:01+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/asometech_300w_gan_charging_station.html</loc>
+    <lastmod>2026-12-23T00:52:22+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/asometech_300w_gan_charging_station.jpg</image:loc>
+      <image:title>ASOMETECH 300W GaN Charging Station Review: Big Power for $60</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/250w_led_beam_spot_moving_head_light_focus_shorts.html</loc>
+    <lastmod>2026-12-23T00:47:11+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/250w_led_beam_spot_moving_head_light_focus_shorts.jpg</image:loc>
+      <image:title>Best 250W LED Moving Head Light? Compare This Beam Spot Option #Shorts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/motion_sensor_puck_lights_rechargeable_led.html</loc>
@@ -275,6 +291,54 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/real_time_offline_translation_scanner_pen.html</loc>
+    <lastmod>2026-12-22T21:07:31+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/real_time_offline_translation_scanner_pen.jpg</image:loc>
+      <image:title>Translation Scanner Pen Buyer&#x27;s Guide: Features and What to Check</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/maono_pd100x_rgb_gaming_microphone.html</loc>
+    <lastmod>2026-12-22T21:03:21+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/maono_pd100x_rgb_gaming_microphone.jpg</image:loc>
+      <image:title>Clearer Gaming Chat with the MAONO PD100X RGB Gaming Microphone</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/u_king_2pcs_led_beam_pinspot_light_3w_super.html</loc>
+    <lastmod>2026-12-22T19:10:59+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/u_king_2pcs_led_beam_pinspot_light_3w_super.jpg</image:loc>
+      <image:title>U&#x27;King 2PCS 3W LED Pinspot Lights: Strong Value for the Price</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/sonoff_mini_duo_zigbee_smart_switch_2_ch_16a_shorts.html</loc>
+    <lastmod>2026-12-22T17:08:49+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/sonoff_mini_duo_zigbee_smart_switch_2_ch_16a_shorts.jpg</image:loc>
+      <image:title>SONOFF MINI DUO Zigbee Smart Switch 2-Ch 16A — What You Should Know #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/mchose_v9_pro_2_gaming_headset_shorts.html</loc>
+    <lastmod>2026-12-22T17:03:20+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/mchose_v9_pro_2_gaming_headset_shorts.jpg</image:loc>
+      <image:title>MCHOSE V9 Pro 2 Gaming Headset — Is It Actually Worth It? #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/geeetech_10kg_in_one_box_matte_petg_silk.html</loc>
+    <lastmod>2026-12-22T16:58:24+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/geeetech_10kg_in_one_box_matte_petg_silk.jpg</image:loc>
+      <image:title>Stock Up Easily with GEEETECH 10kg 3D Printer Filament Box</image:title>
     </image:image>
   </url>
   <url>
