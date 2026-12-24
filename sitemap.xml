@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-23T14:20:58+00:00</lastmod>
+    <lastmod>2026-12-24T02:20:58+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-23T14:20:58+00:00</lastmod>
+    <lastmod>2026-12-24T02:20:58+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-23T14:20:58+00:00</lastmod>
+    <lastmod>2026-12-24T02:20:58+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/ziboo_true_rms_digital_multimeter.html</loc>
+    <lastmod>2026-12-24T01:15:08+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/ziboo_true_rms_digital_multimeter.jpg</image:loc>
+      <image:title>ZIBOO True RMS Digital Multimeter Review: Practical Features for the Price</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/cailab_petg_3d_printer_filament_pack.html</loc>
+    <lastmod>2026-12-24T00:54:26+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/cailab_petg_3d_printer_filament_pack.jpg</image:loc>
+      <image:title>Cailab PETG 3D Printer Filament Pack Buyer’s Guide</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/eryone_asa_carbon_fiber_1_75mm_3d_print_filament.html</loc>
@@ -307,6 +323,62 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/wireless_blind_spot_camera_system_shorts.html</loc>
+    <lastmod>2026-12-23T23:13:45+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/wireless_blind_spot_camera_system_shorts.jpg</image:loc>
+      <image:title>Wireless Blind Spot Camera System — Design, Build &amp; Features Explained #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/a4_dtf_printer_with_l1358_printhead.html</loc>
+    <lastmod>2026-12-23T22:51:00+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/a4_dtf_printer_with_l1358_printhead.jpg</image:loc>
+      <image:title>Looking for an A4 DTF Printer? Check Out This L1358 Model</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/camera_glasses_sports_action_1080p_hd_video.html</loc>
+    <lastmod>2026-12-23T20:54:22+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/camera_glasses_sports_action_1080p_hd_video.jpg</image:loc>
+      <image:title>1080P Camera Glasses Review: Hands-Free Recording for Less</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/mevaden_1_39_inch_hd_bluetooth_call_smart_watch.html</loc>
+    <lastmod>2026-12-23T19:04:36+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/mevaden_1_39_inch_hd_bluetooth_call_smart_watch.jpg</image:loc>
+      <image:title>MEVADEN Bluetooth Calling Smartwatch Buyer’s Guide and Overview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/type_c_rechargeable_motion_sensor_led_bar_light.html</loc>
+    <lastmod>2026-12-23T17:11:58+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/type_c_rechargeable_motion_sensor_led_bar_light.jpg</image:loc>
+      <image:title>Type C Rechargeable Motion Sensor LED Bar Light Buyer&#x27;s Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/asecam_4k_poe_outdoor_security_camera.html</loc>
+    <lastmod>2026-12-23T16:52:31+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/asecam_4k_poe_outdoor_security_camera.jpg</image:loc>
+      <image:title>ASECAM 4K PoE Outdoor Security Camera Buyer&#x27;s Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/usb_rechargeable_magnetic_night_light_4_5v_led.html</loc>
+    <lastmod>2026-12-23T15:12:29+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/usb_rechargeable_magnetic_night_light_4_5v_led.jpg</image:loc>
+      <image:title>USB Rechargeable Magnetic Night Light for Just Rp20,495</image:title>
     </image:image>
   </url>
   <url>
