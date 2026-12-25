@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-25T02:20:58+00:00</lastmod>
+    <lastmod>2026-12-25T14:20:57+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-25T02:20:58+00:00</lastmod>
+    <lastmod>2026-12-25T14:20:57+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-25T02:20:58+00:00</lastmod>
+    <lastmod>2026-12-25T14:20:57+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/qcy_ht18_wireless_earbuds_with_anc_50h_playtime_shorts.html</loc>
+    <lastmod>2026-12-25T13:09:42+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/qcy_ht18_wireless_earbuds_with_anc_50h_playtime_shorts.jpg</image:loc>
+      <image:title>QCY HT18 Wireless Earbuds — Design, ANC &amp; Key Features Explained #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/kingroon_5kg_1_75mm_filament_mix_shorts.html</loc>
+    <lastmod>2026-12-25T11:03:25+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/kingroon_5kg_1_75mm_filament_mix_shorts.jpg</image:loc>
+      <image:title>Stock Up on 3D Filament: KINGROON 5kg PLA TPU PETG Mix #Shorts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/usb_rechargeable_magnetic_led_night_lamp_motion.html</loc>
@@ -355,6 +371,70 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/vintage_waxed_canvas_laptop_backpack.html</loc>
+    <lastmod>2026-12-25T09:14:41+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/vintage_waxed_canvas_laptop_backpack.jpg</image:loc>
+      <image:title>Waxed Canvas Laptop Backpack for Commuting and Travel</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/wireless_led_motion_sensor_lamp_night_light_usb.html</loc>
+    <lastmod>2026-12-25T07:15:32+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/wireless_led_motion_sensor_lamp_night_light_usb.jpg</image:loc>
+      <image:title>Wireless LED Motion Sensor Lamp Night Light USB — What You Should Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/tuya_smart_ai_robot_wifi_early_education_for.html</loc>
+    <lastmod>2026-12-25T07:13:29+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/tuya_smart_ai_robot_wifi_early_education_for.jpg</image:loc>
+      <image:title>Make Early Learning More Engaging with the Tuya Smart AI Robot</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/550w_7_in_1_gan_charging_station_shorts.html</loc>
+    <lastmod>2026-12-25T06:49:04+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/550w_7_in_1_gan_charging_station_shorts.jpg</image:loc>
+      <image:title>550W 7-in-1 GaN Charging Station — Design, Features &amp; Buying Guide #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/xvim_1080p_solar_security_camera_wireless_wifi_2k.html</loc>
+    <lastmod>2026-12-25T05:16:19+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/xvim_1080p_solar_security_camera_wireless_wifi_2k.jpg</image:loc>
+      <image:title>Simpler Outdoor Monitoring with the XVIM 1080p Solar Wi-Fi Camera</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/qidi_pla_rapido_high_speed_filament_shorts.html</loc>
+    <lastmod>2026-12-25T03:09:25+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/qidi_pla_rapido_high_speed_filament_shorts.jpg</image:loc>
+      <image:title>QIDI PLA Rapido High-Speed Filament — Is It Actually Worth It? #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/ai_intelligent_robot_doubao_deepseek_thousand.html</loc>
+    <lastmod>2026-12-25T02:51:33+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/ai_intelligent_robot_doubao_deepseek_thousand.jpg</image:loc>
+      <image:title>Doubao DeepSeek AI Robot Buyer&#x27;s Guide Before You Buy</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/2pcs_lot_mini_led_moving_head_light_150w_shorts.html</loc>
+    <lastmod>2026-12-25T02:47:44+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/2pcs_lot_mini_led_moving_head_light_150w_shorts.jpg</image:loc>
+      <image:title>Best Mini LED Moving Head Light? 2-Piece Beam and Spot Setup #Shorts</image:title>
     </image:image>
   </url>
   <url>
