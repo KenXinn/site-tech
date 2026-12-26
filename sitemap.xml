@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-25T14:20:57+00:00</lastmod>
+    <lastmod>2026-12-26T02:21:05+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-25T14:20:57+00:00</lastmod>
+    <lastmod>2026-12-26T02:21:05+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-25T14:20:57+00:00</lastmod>
+    <lastmod>2026-12-26T02:21:05+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/action_camera_1080p_hd_handheld_gimbal_1_4_ips.html</loc>
+    <lastmod>2026-12-26T00:51:34+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/action_camera_1080p_hd_handheld_gimbal_1_4_ips.jpg</image:loc>
+      <image:title>1080P Handheld Gimbal Camera at $11.50: What to Check</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/sports_cameras_4k_hd_mini_camera_ultra_x50_shorts.html</loc>
+    <lastmod>2026-12-25T23:12:25+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/sports_cameras_4k_hd_mini_camera_ultra_x50_shorts.jpg</image:loc>
+      <image:title>Ultra X50 4K Mini Sports Camera at $33.67: A Closer Look #Shorts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/qcy_ht18_wireless_earbuds_with_anc_50h_playtime_shorts.html</loc>
@@ -371,6 +387,46 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/hiwonder_wonderduck_15dof_bipedal_robot_duck_shorts.html</loc>
+    <lastmod>2026-12-25T21:02:18+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/hiwonder_wonderduck_15dof_bipedal_robot_duck_shorts.jpg</image:loc>
+      <image:title>Hiwonder WonderDuck Robot Duck: 15DOF Value at $632.51 #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/enabot_ebo_se_smart_robot_intelligent_mobile.html</loc>
+    <lastmod>2026-12-25T20:58:37+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/enabot_ebo_se_smart_robot_intelligent_mobile.jpg</image:loc>
+      <image:title>Best Mobile Camera Robot? Enabot EBO SE Review</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/portable_spot_welder_5500mah_9_gear_power_bank_shorts.html</loc>
+    <lastmod>2026-12-25T19:09:21+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/portable_spot_welder_5500mah_9_gear_power_bank_shorts.jpg</image:loc>
+      <image:title>Portable Spot Welder 5500mAh 9 Gear Power Bank — Is It Actually Worth It? #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/geeetech_1_75mm_tpu_flexible_filament_shorts.html</loc>
+    <lastmod>2026-12-25T19:00:17+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/geeetech_1_75mm_tpu_flexible_filament_shorts.jpg</image:loc>
+      <image:title>GEEETECH TPU Filament Buyer’s Guide: Specs to Check Before You Buy #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/smart_watch_for_women_1_32_amoled_bluetooth_call.html</loc>
+    <lastmod>2026-12-25T17:11:35+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/smart_watch_for_women_1_32_amoled_bluetooth_call.jpg</image:loc>
+      <image:title>Smart Watch for Women 1.32 AMOLED Bluetooth Call — Is It Actually Worth It?</image:title>
     </image:image>
   </url>
   <url>
