@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-26T02:21:05+00:00</lastmod>
+    <lastmod>2026-12-26T14:20:55+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-26T02:21:05+00:00</lastmod>
+    <lastmod>2026-12-26T14:20:55+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-26T02:21:05+00:00</lastmod>
+    <lastmod>2026-12-26T14:20:55+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/landu_2kg_matte_pla_filament.html</loc>
+    <lastmod>2026-12-26T13:04:42+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/landu_2kg_matte_pla_filament.jpg</image:loc>
+      <image:title>LANDU 2kg Matte PLA Filament — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/g6_retro_mini_keychain_thumb_camera_1080p_hd.html</loc>
+    <lastmod>2026-12-26T13:00:34+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/g6_retro_mini_keychain_thumb_camera_1080p_hd.jpg</image:loc>
+      <image:title>G6 Retro Mini Keychain Camera Buyer’s Guide and Overview</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/action_camera_1080p_hd_handheld_gimbal_1_4_ips.html</loc>
@@ -387,6 +403,78 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/kingroon_pla_filament_1_75mm_3d_printer_filament_shorts.html</loc>
+    <lastmod>2026-12-26T11:04:08+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/kingroon_pla_filament_1_75mm_3d_printer_filament_shorts.jpg</image:loc>
+      <image:title>Before You Buy KINGROON PLA Filament: 1.75mm Buyer’s Guide #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/hiwonder_h5s_16dof_humanoid_robot_singing.html</loc>
+    <lastmod>2026-12-26T11:02:37+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/hiwonder_h5s_16dof_humanoid_robot_singing.jpg</image:loc>
+      <image:title>Hiwonder H5S 16DOF Humanoid Robot Review: Singing and Dancing Value</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/zoyi_ztr01_25000_counts_true_rms_multimeter_shorts.html</loc>
+    <lastmod>2026-12-26T09:18:07+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/zoyi_ztr01_25000_counts_true_rms_multimeter_shorts.jpg</image:loc>
+      <image:title>Looking for a True RMS Multimeter? Check Out the ZOYI ZT-R01 #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/yeelight_rgb_induction_night_light_motion.html</loc>
+    <lastmod>2026-12-26T09:17:46+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/yeelight_rgb_induction_night_light_motion.jpg</image:loc>
+      <image:title>Before You Buy Yeelight RGB Motion Night Light: Buyer’s Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/qcy_melobuds_n60_wireless_earbuds_45h_bluetooth.html</loc>
+    <lastmod>2026-12-26T09:10:28+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/qcy_melobuds_n60_wireless_earbuds_45h_bluetooth.jpg</image:loc>
+      <image:title>Looking for Wireless Earbuds? Check Out the QCY MeloBuds N60</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/action_camera_with_4k_330_face_tracking_gimbal.html</loc>
+    <lastmod>2026-12-26T06:51:40+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/action_camera_with_4k_330_face_tracking_gimbal.jpg</image:loc>
+      <image:title>4K Face-Tracking Action Camera — Design, Gimbal and Features Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/a3_uv_flatbed_varnish_printer.html</loc>
+    <lastmod>2026-12-26T06:51:21+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/a3_uv_flatbed_varnish_printer.jpg</image:loc>
+      <image:title>Looking for an A3 UV Flatbed Printer? Compare This Varnish Model</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/smart_ai_robot_with_dynamic_emotions_voice.html</loc>
+    <lastmod>2026-12-26T05:11:49+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/smart_ai_robot_with_dynamic_emotions_voice.jpg</image:loc>
+      <image:title>Smart AI Robot with Dynamic Emotions — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/digital_clamp_meter_tester_clamp_multimeter.html</loc>
+    <lastmod>2026-12-26T04:57:43+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/digital_clamp_meter_tester_clamp_multimeter.jpg</image:loc>
+      <image:title>Digital Clamp Meter Tester — Design, Build &amp; Key Features Explained</image:title>
     </image:image>
   </url>
   <url>
