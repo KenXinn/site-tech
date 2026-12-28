@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-28T02:20:58+00:00</lastmod>
+    <lastmod>2026-12-28T14:20:59+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-28T02:20:58+00:00</lastmod>
+    <lastmod>2026-12-28T14:20:59+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-28T02:20:58+00:00</lastmod>
+    <lastmod>2026-12-28T14:20:59+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/sherway_5k_action_camera_with_optical_image_shorts.html</loc>
+    <lastmod>2026-12-28T13:13:39+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/sherway_5k_action_camera_with_optical_image_shorts.jpg</image:loc>
+      <image:title>Sherway 5K Action Camera with Optical Image Stabilization — Is It Actually Worth It? #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/v31_smart_mini_security_camera.html</loc>
+    <lastmod>2026-12-28T11:17:46+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/v31_smart_mini_security_camera.jpg</image:loc>
+      <image:title>V31 Smart Mini Security Camera Review: Full HD Features for the Price</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/usb_c_charging_adapter_for_xreal_glasses_shorts.html</loc>
@@ -451,6 +467,54 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/super_bright_magnetic_led_torch_shorts.html</loc>
+    <lastmod>2026-12-28T11:15:15+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/super_bright_magnetic_led_torch_shorts.jpg</image:loc>
+      <image:title>Magnetic LED Torch — Design, Features and Hands-Free Use Explained #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/portable_mma_and_lift_tig_welder_shorts.html</loc>
+    <lastmod>2026-12-28T07:11:21+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/portable_mma_and_lift_tig_welder_shorts.jpg</image:loc>
+      <image:title>Portable MMA Lift TIG Welder — Design, Build &amp; Key Features Explained #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/flashforge_high_speed_3d_printer_filament_pack_shorts.html</loc>
+    <lastmod>2026-12-28T07:00:36+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/flashforge_high_speed_3d_printer_filament_pack_shorts.jpg</image:loc>
+      <image:title>Smoother 3D Prints? FLASHFORGE High-Speed 3D Printer Filament Pack #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/motion_sensor_light_wireless_led_night_light_usb_shorts.html</loc>
+    <lastmod>2026-12-28T05:08:37+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/motion_sensor_light_wireless_led_night_light_usb_shorts.jpg</image:loc>
+      <image:title>Before You Buy a Wireless Motion Sensor Light: Buyer&#x27;s Guide #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/katur_2pcs_h1_led_bulbs_super_bright_high.html</loc>
+    <lastmod>2026-12-28T05:05:06+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/katur_2pcs_h1_led_bulbs_super_bright_high.jpg</image:loc>
+      <image:title>Dim Headlights? Katur 2Pcs H1 LED Bulbs Super Bright High Review</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/insta360_go_ultra_a_palm_sized_4k_powerhouse.html</loc>
+    <lastmod>2026-12-28T03:04:08+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/insta360_go_ultra_a_palm_sized_4k_powerhouse.jpg</image:loc>
+      <image:title>Insta360 GO Ultra 4K Camera: Strong Value at $381.44?</image:title>
     </image:image>
   </url>
   <url>
