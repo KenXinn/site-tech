@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-29T02:20:58+00:00</lastmod>
+    <lastmod>2026-12-29T14:21:01+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-29T02:20:58+00:00</lastmod>
+    <lastmod>2026-12-29T14:21:01+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-29T02:20:58+00:00</lastmod>
+    <lastmod>2026-12-29T14:21:01+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/nexaforge_matte_pla_filament_bundle_shorts.html</loc>
+    <lastmod>2026-12-29T13:10:25+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/nexaforge_matte_pla_filament_bundle_shorts.jpg</image:loc>
+      <image:title>Best Matte PLA Filament? Nexaforge 3D Printer Filament Bundle Review #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/kingroon_high_speed_petg_filament_1_75mm.html</loc>
+    <lastmod>2026-12-29T13:06:00+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/kingroon_high_speed_petg_filament_1_75mm.jpg</image:loc>
+      <image:title>KINGROON High-Speed PETG Filament 1.75mm — Is It Actually Worth It?</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/eryone_pla_matte_premium_filament_3d.html</loc>
@@ -483,6 +499,38 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/motion_sensor_lamp_night_light_wireless_led_usb.html</loc>
+    <lastmod>2026-12-29T11:09:26+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/motion_sensor_lamp_night_light_wireless_led_usb.jpg</image:loc>
+      <image:title>Wireless LED USB Motion Sensor Lamp Night Light Review</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/timekettle_w4_pro_translator_earbuds.html</loc>
+    <lastmod>2026-12-29T09:16:57+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/timekettle_w4_pro_translator_earbuds.jpg</image:loc>
+      <image:title>Timekettle W4 Pro Translator Earbuds for Easier Conversations</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/square_head_static_torque_sensor_high_sensitivity.html</loc>
+    <lastmod>2026-12-29T07:15:36+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/square_head_static_torque_sensor_high_sensitivity.jpg</image:loc>
+      <image:title>Square Head Static Torque Sensor Review: 2.0mV/V Value</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/chimu_vitalis3d_intraoral_scanner_with_23_8.html</loc>
+    <lastmod>2026-12-29T04:57:09+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/chimu_vitalis3d_intraoral_scanner_with_23_8.jpg</image:loc>
+      <image:title>CHIMU VITALIS 3D Intraoral Scanner Buyer&#x27;s Guide</image:title>
     </image:image>
   </url>
   <url>
