@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-28T14:20:59+00:00</lastmod>
+    <lastmod>2026-12-29T02:20:58+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-28T14:20:59+00:00</lastmod>
+    <lastmod>2026-12-29T02:20:58+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-28T14:20:59+00:00</lastmod>
+    <lastmod>2026-12-29T02:20:58+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/eryone_pla_matte_premium_filament_3d.html</loc>
+    <lastmod>2026-12-29T01:00:15+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/eryone_pla_matte_premium_filament_3d.jpg</image:loc>
+      <image:title>Looking for PLA 3D Printer Filament? Check Out ERYONE Matte Multicolour</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/rgb_motion_sensor_ceiling_light_16_colors_usb.html</loc>
+    <lastmod>2026-12-28T19:13:10+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/rgb_motion_sensor_ceiling_light_16_colors_usb.jpg</image:loc>
+      <image:title>RGB Motion Sensor Ceiling Light Buyer&#x27;s Guide and Overview</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/sherway_5k_action_camera_with_optical_image_shorts.html</loc>
@@ -467,6 +483,38 @@
     <image:image>
       <image:loc>https://tech.sengkunidev.web.id/images/starlink_mini_waterproof_carry_case.jpg</image:loc>
       <image:title>Starlink Mini Waterproof Carry Case — Design, Build and Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/rgb_gaming_lights_strip_monitor_backlight_led_shorts.html</loc>
+    <lastmod>2026-12-28T19:13:09+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/rgb_gaming_lights_strip_monitor_backlight_led_shorts.jpg</image:loc>
+      <image:title>Looking for RGB Monitor Lights? Check Out This LED Backlight Strip #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/2026_new_gps_track_smart_watch_men_1_85_inch.html</loc>
+    <lastmod>2026-12-28T18:47:08+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/2026_new_gps_track_smart_watch_men_1_85_inch.jpg</image:loc>
+      <image:title>2026 GPS Smart Watch for Men — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/mini_led_8x3w_rgbw_moving_head_light_led.html</loc>
+    <lastmod>2026-12-28T17:08:39+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/mini_led_8x3w_rgbw_moving_head_light_led.jpg</image:loc>
+      <image:title>Mini LED RGBW Moving Head Light: Strong Value at $26.59?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/2pcs_30cm_type_c_rechargeable_led_night_light.html</loc>
+    <lastmod>2026-12-28T14:48:12+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/2pcs_30cm_type_c_rechargeable_led_night_light.jpg</image:loc>
+      <image:title>2-Pack Rechargeable Type-C LED Night Light — Is It Actually Worth It?</image:title>
     </image:image>
   </url>
   <url>
