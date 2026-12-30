@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>Sengkuni Tech Notes</title>
     <link>https://tech.sengkunidev.web.id/</link>
+    <atom:link href="https://tech.sengkunidev.web.id/feed.xml" rel="self" type="application/rss+xml" />
     <description>Concise reviews, buyer checklists, and video guides on 3D printing, smart gadgets, and everyday tech.</description>
     <language>en-us</language>
     <lastBuildDate>Wed, 30 Dec 2026 16:31:44 GMT</lastBuildDate>
@@ -455,20 +456,20 @@
       <media:content url="https://tech.sengkunidev.web.id/images/kingroon_5kg_silk_tricolor_pla_filament_1_75mm.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
-      <title>Ourlife 5K Action Camera Buyer&#x27;s Guide Before You Buy</title>
-      <link>https://tech.sengkunidev.web.id/p/ourlife_5k30fps_action_camera_2_0_touch_lcd_170.html</link>
-      <guid isPermaLink="true">https://tech.sengkunidev.web.id/p/ourlife_5k30fps_action_camera_2_0_touch_lcd_170.html</guid>
-      <pubDate>Wed, 16 Dec 2026 13:01:34 GMT</pubDate>
-      <description>Was $140.41, now $59.09</description>
-      <media:content url="https://tech.sengkunidev.web.id/images/ourlife_5k30fps_action_camera_2_0_touch_lcd_170.jpg" medium="image" type="image/jpeg" />
+      <title>XTAR X6 Starlink Mini Power Base: Portable Value at $29.58</title>
+      <link>https://tech.sengkunidev.web.id/p/xtar_x6_starlink_mini_power_base.html</link>
+      <guid isPermaLink="true">https://tech.sengkunidev.web.id/p/xtar_x6_starlink_mini_power_base.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:53:13 GMT</pubDate>
+      <description>Was $46.95, now $29.58</description>
+      <media:content url="https://tech.sengkunidev.web.id/images/xtar_x6_starlink_mini_power_base.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
-      <title>Insta360 GO 3S Tiny Action Camera — Design, Build &amp; Key Features</title>
-      <link>https://tech.sengkunidev.web.id/p/insta360_go_3s_tiny_action_camera_4k_30fps.html</link>
-      <guid isPermaLink="true">https://tech.sengkunidev.web.id/p/insta360_go_3s_tiny_action_camera_4k_30fps.html</guid>
-      <pubDate>Wed, 16 Dec 2026 12:57:47 GMT</pubDate>
-      <description>Was $693.10, now $282.26</description>
-      <media:content url="https://tech.sengkunidev.web.id/images/insta360_go_3s_tiny_action_camera_4k_30fps.jpg" medium="image" type="image/jpeg" />
+      <title>Wireless ANC Gaming Earbuds: Impressive Features for the Price</title>
+      <link>https://tech.sengkunidev.web.id/p/wireless_anc_gaming_earbuds_with_case.html</link>
+      <guid isPermaLink="true">https://tech.sengkunidev.web.id/p/wireless_anc_gaming_earbuds_with_case.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:53:01 GMT</pubDate>
+      <description>Was $67.93, now $27.39</description>
+      <media:content url="https://tech.sengkunidev.web.id/images/wireless_anc_gaming_earbuds_with_case.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Baseus Bowie MC2 Air Clip-On TWS Earbuds — Is It Actually Worth It?</title>
@@ -479,12 +480,12 @@
       <media:content url="https://tech.sengkunidev.web.id/images/baseus_bowie_mc2_air_clip_on_tws_earbuds_ear.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
-      <title>VIVO 8K Handheld Action Camera — Is It Actually Worth It?</title>
-      <link>https://tech.sengkunidev.web.id/p/vivo_8k_handheld_action_camera_180rotatable_lens.html</link>
-      <guid isPermaLink="true">https://tech.sengkunidev.web.id/p/vivo_8k_handheld_action_camera_180rotatable_lens.html</guid>
-      <pubDate>Tue, 15 Dec 2026 23:05:49 GMT</pubDate>
-      <description>Was $45.65, now $41.79</description>
-      <media:content url="https://tech.sengkunidev.web.id/images/vivo_8k_handheld_action_camera_180rotatable_lens.jpg" medium="image" type="image/jpeg" />
+      <title>PIVA G71 7-in-1 USB-C Dock: Strong Value for the Price</title>
+      <link>https://tech.sengkunidev.web.id/p/piva_g71_7_in_1_usb_c_dock.html</link>
+      <guid isPermaLink="true">https://tech.sengkunidev.web.id/p/piva_g71_7_in_1_usb_c_dock.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:51:47 GMT</pubDate>
+      <description>Was $46.63, now $38.83</description>
+      <media:content url="https://tech.sengkunidev.web.id/images/piva_g71_7_in_1_usb_c_dock.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>XTAR X6 Starlink Mini Power Base: Portable Value at $29.58</title>

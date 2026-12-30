@@ -1,3 +1,30 @@
+# Search Engine & AI Search Crawler Policy
+User-agent: Googlebot
+Allow: /
+Disallow: /ads.js
+Disallow: /*?*
+
+User-agent: Googlebot-Image
+Allow: /images/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /ads.js
+Disallow: /*?*
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
 User-agent: *
 Allow: /
+Disallow: /ads.js
+Disallow: /*?*
+
 Sitemap: https://tech.sengkunidev.web.id/sitemap.xml
+Sitemap: https://tech.sengkunidev.web.id/feed.xml

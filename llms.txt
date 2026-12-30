@@ -1,0 +1,30 @@
+# Sengkuni Tech Notes
+> Concise reviews, buyer checklists, and video guides on 3D printing, smart gadgets, and everyday tech.
+
+## Feeds & Indexing
+- Homepage: https://tech.sengkunidev.web.id/
+- XML Sitemap: https://tech.sengkunidev.web.id/sitemap.xml
+- RSS Feed: https://tech.sengkunidev.web.id/feed.xml
+- About: https://tech.sengkunidev.web.id/about.html
+
+## Featured Articles
+- [XTAR X6 Starlink Mini Power Base: Portable Value at $29.58](https://tech.sengkunidev.web.id/p/xtar_x6_starlink_mini_power_base.html)
+- [Wireless ANC Gaming Earbuds: Impressive Features for the Price](https://tech.sengkunidev.web.id/p/wireless_anc_gaming_earbuds_with_case.html)
+- [WiFi Smart Boiler Thermostat Controller — Is It Actually Worth It?](https://tech.sengkunidev.web.id/p/wifi_smart_boiler_thermostat_controller.html)
+- [Walksnail Ascent FPV VRX Receiver Buyer's Guide and Overview](https://tech.sengkunidev.web.id/p/walksnail_ascent_fpv_vrx_receiver.html)
+- [Starlink Mini Waterproof Carry Case — Design, Build and Features](https://tech.sengkunidev.web.id/p/starlink_mini_waterproof_carry_case.html)
+- [Solar GPS HUD Speedometer — Is It Actually Worth It?](https://tech.sengkunidev.web.id/p/solar_gps_hud_digital_speedometer.html)
+- [Looking for a Bluetooth Calling Smartwatch? Check Out This Fitness Tracker](https://tech.sengkunidev.web.id/p/smartwatch_with_bluetooth_calling_and_fitness.html)
+- [PIVA G71 7-in-1 USB-C Dock: Strong Value for the Price](https://tech.sengkunidev.web.id/p/piva_g71_7_in_1_usb_c_dock.html)
+- [MOVESPEED AC10 NVMe SSD Enclosure — Design, Build & Features](https://tech.sengkunidev.web.id/p/movespeed_ac10_nvme_ssd_enclosure.html)
+- [Lenovo TA410 Bluetooth Ear Clip Earbuds for Sport and Everyday Listening](https://tech.sengkunidev.web.id/p/lenovo_ta410_bluetooth_ear_clip_earbuds.html)
+- [Lenovo EA189 Bluetooth 5.4 Earbuds: Impressive Value for the Price](https://tech.sengkunidev.web.id/p/lenovo_ea189_bluetooth_5_4_earbuds.html)
+- [Bluetooth DAC Audio Receiver Buyer’s Guide: Key Specs Before You Buy](https://tech.sengkunidev.web.id/p/hifi_bluetooth_dac_audio_receiver.html)
+- [Eyoyo Wearable Bluetooth Barcode Scanner — Is It Actually Worth It?](https://tech.sengkunidev.web.id/p/eyoyo_wearable_bluetooth_barcode_scanner.html)
+- [ESP32-C6 AMOLED Touchscreen Board — Design and Features Explained](https://tech.sengkunidev.web.id/p/esp32_c6_amoled_touchscreen_development_board.html)
+- [ELEGOO Neptune 3 Pro 3D Printer — Is It Actually Worth It?](https://tech.sengkunidev.web.id/p/elegoo_neptune_3_pro_3d_printer.html)
+- [Automatic 3-Speed Water Booster Pump — Is It Actually Worth It?](https://tech.sengkunidev.web.id/p/automatic_3_speed_water_booster_pump.html)
+- [Y2 Bluetooth Calling Fitness Smartwatch — Design, Build & Features Explained](https://tech.sengkunidev.web.id/p/y2_bluetooth_calling_fitness_smartwatch.html)
+- [Women's Bluetooth Calling Smartwatch: Impressive Features for $21.49?](https://tech.sengkunidev.web.id/p/women_s_bluetooth_calling_smartwatch.html)
+- [TURZX 4.6-Inch PC Sensor Display Buyer's Guide and Overview](https://tech.sengkunidev.web.id/p/turzx_4_6_inch_pc_sensor_display.html)
+- [Looking for an Eight-Channel Servo Tester? Check Out the ToolkitRC ST8](https://tech.sengkunidev.web.id/p/toolkitrc_st8_eight_channel_servo_tester.html)
