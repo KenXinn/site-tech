@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-30T18:33:50+00:00</lastmod>
+    <lastmod>2026-12-31T02:20:59+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-30T18:33:50+00:00</lastmod>
+    <lastmod>2026-12-31T02:20:59+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-30T18:33:50+00:00</lastmod>
+    <lastmod>2026-12-31T02:20:59+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/motion_sensor_led_night_light_usb_rechargeable_shorts.html</loc>
+    <lastmod>2026-12-30T23:10:37+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/motion_sensor_led_night_light_usb_rechargeable_shorts.jpg</image:loc>
+      <image:title>Comparing Motion Sensor LED Night Lights: USB Rechargeable Magnetic Option #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/aolon_military_smart_watch_compass_flashlight.html</loc>
+    <lastmod>2026-12-30T22:54:31+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/aolon_military_smart_watch_compass_flashlight.jpg</image:loc>
+      <image:title>Looking for a Military Smartwatch? Check Out This Aolon Compass Watch</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/victor_9801_pro_digital_multimeter_6000_counts_tft_shorts.html</loc>
