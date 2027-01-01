@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2027-01-01T02:20:59+00:00</lastmod>
+    <lastmod>2027-01-01T14:21:27+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2027-01-01T02:20:59+00:00</lastmod>
+    <lastmod>2027-01-01T14:21:27+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2027-01-01T02:20:59+00:00</lastmod>
+    <lastmod>2027-01-01T14:21:27+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/anycubic_tpu_flexible_3d_printer_filament.html</loc>
+    <lastmod>2027-01-01T12:55:04+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/anycubic_tpu_flexible_3d_printer_filament.jpg</image:loc>
+      <image:title>ANYCUBIC TPU Flexible Filament Buyer&#x27;s Guide and Overview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/inksonic_f13_a3_dtf_printer_shorts.html</loc>
+    <lastmod>2027-01-01T09:06:48+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/inksonic_f13_a3_dtf_printer_shorts.jpg</image:loc>
+      <image:title>Looking for an A3+ DTF Printer? Check Out the InkSonic F13 #Shorts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/xiaomi_1_6m_bluetooth_selfie_stick_tripod.html</loc>

@@ -8,6 +8,8 @@
 - About: https://tech.sengkunidev.web.id/about.html
 
 ## Featured Articles
+- [ANYCUBIC TPU Flexible Filament Buyer's Guide and Overview](https://tech.sengkunidev.web.id/p/anycubic_tpu_flexible_3d_printer_filament.html)
+- [Looking for an A3+ DTF Printer? Check Out the InkSonic F13 #Shorts](https://tech.sengkunidev.web.id/p/inksonic_f13_a3_dtf_printer_shorts.html)
 - [Xiaomi Selfie Stick Tripod — Design, Build and Key Features Explained](https://tech.sengkunidev.web.id/p/xiaomi_1_6m_bluetooth_selfie_stick_tripod.html)
 - [Before You Buy a Portable 4G LTE Hotspot: Key Specs and Buyer Guide #Shorts](https://tech.sengkunidev.web.id/p/portable_4g_lte_pocket_wi_fi_hotspot_shorts.html)
 - [ANENG AN870 Smart Multimeter Review for Easier Electrical Testing #Shorts](https://tech.sengkunidev.web.id/p/aneng_an870_smart_multimeter_digital_profesional_shorts.html)
@@ -31,5 +33,3 @@
 - [Portable Soldering Made Easier: ZOYI ZT-T12 100W USB-C PD Iron](https://tech.sengkunidev.web.id/p/zoyi_zt_t12_100w_smart_soldering_iron_type_c_pd.html)
 - [Before You Buy SHEHDS LED Zoom Beam Wash: Buyer's Guide #Shorts](https://tech.sengkunidev.web.id/p/shehds_new_led_zoom_19x15w_19x25w_4in1_beam_wash_shorts.html)
 - [LANDU 2kg Matte PLA Filament — Is It Actually Worth It?](https://tech.sengkunidev.web.id/p/landu_2kg_matte_pla_filament.html)
-- [G6 Retro Mini Keychain Camera Buyer’s Guide and Overview](https://tech.sengkunidev.web.id/p/g6_retro_mini_keychain_thumb_camera_1080p_hd.html)
-- [1080P Handheld Gimbal Camera at $11.50: What to Check](https://tech.sengkunidev.web.id/p/action_camera_1080p_hd_handheld_gimbal_1_4_ips.html)
