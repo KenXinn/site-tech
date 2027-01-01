@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-31T14:21:00+00:00</lastmod>
+    <lastmod>2027-01-01T02:20:59+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-31T14:21:00+00:00</lastmod>
+    <lastmod>2027-01-01T02:20:59+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-31T14:21:00+00:00</lastmod>
+    <lastmod>2027-01-01T02:20:59+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/xiaomi_1_6m_bluetooth_selfie_stick_tripod.html</loc>
+    <lastmod>2027-01-01T01:23:57+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/xiaomi_1_6m_bluetooth_selfie_stick_tripod.jpg</image:loc>
+      <image:title>Xiaomi Selfie Stick Tripod — Design, Build and Key Features Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/portable_4g_lte_pocket_wi_fi_hotspot_shorts.html</loc>
+    <lastmod>2026-12-31T23:14:10+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/portable_4g_lte_pocket_wi_fi_hotspot_shorts.jpg</image:loc>
+      <image:title>Before You Buy a Portable 4G LTE Hotspot: Key Specs and Buyer Guide #Shorts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/aneng_an870_smart_multimeter_digital_profesional_shorts.html</loc>
