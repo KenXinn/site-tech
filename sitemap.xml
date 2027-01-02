@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2027-01-02T02:21:25+00:00</lastmod>
+    <lastmod>2027-01-02T14:21:27+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2027-01-02T02:21:25+00:00</lastmod>
+    <lastmod>2027-01-02T14:21:27+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2027-01-02T02:21:25+00:00</lastmod>
+    <lastmod>2027-01-02T14:21:27+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/kingroon_5kg_1_75mm_filament_bundle_shorts.html</loc>
+    <lastmod>2027-01-02T13:08:58+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/kingroon_5kg_1_75mm_filament_bundle_shorts.jpg</image:loc>
+      <image:title>Comparing 3D Printer Filament? KINGROON 5kg PLA, PETG, TPU and ABS #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/new_ultra_thin_smart_watch_men_1_96_amoled_shorts.html</loc>
+    <lastmod>2027-01-02T11:13:50+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/new_ultra_thin_smart_watch_men_1_96_amoled_shorts.jpg</image:loc>
+      <image:title>Ultra-Thin AMOLED Smartwatch — Design, Display &amp; Buying Guide #Shorts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/ai_translator_wireless_gaming_earbuds.html</loc>
