@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.sengkunidev.web.id/</loc>
-    <lastmod>2027-01-01T14:21:27+00:00</lastmod>
+    <lastmod>2027-01-02T02:21:25+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/about.html</loc>
-    <lastmod>2027-01-01T14:21:27+00:00</lastmod>
+    <lastmod>2027-01-02T02:21:25+00:00</lastmod>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2027-01-01T14:21:27+00:00</lastmod>
+    <lastmod>2027-01-02T02:21:25+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/ai_translator_wireless_gaming_earbuds.html</loc>
+    <lastmod>2027-01-02T00:54:01+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/ai_translator_wireless_gaming_earbuds.jpg</image:loc>
+      <image:title>AI Translator Wireless Gaming Earbuds — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.sengkunidev.web.id/p/mevaden_steel_1_39_inch_men_s_luxury_smart_watch.html</loc>
+    <lastmod>2027-01-01T23:11:27+00:00</lastmod>
+    <image:image>
+      <image:loc>https://tech.sengkunidev.web.id/images/mevaden_steel_1_39_inch_men_s_luxury_smart_watch.jpg</image:loc>
+      <image:title>MEVADEN Steel Smart Watch Buyer&#x27;s Guide and Overview</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://tech.sengkunidev.web.id/p/anycubic_tpu_flexible_3d_printer_filament.html</loc>
